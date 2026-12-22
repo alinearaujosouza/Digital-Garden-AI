@@ -1,0 +1,65 @@
+{
+  "Tecnologia e IA": [
+    "Agentes",
+    "Automações",
+    "LLMs",
+    "RAG",
+    "Ferramentas digitais"
+  ],
+  "Economia e investimentos": [
+    "VC",
+    "PE",
+    "M&A",
+    "Mercados",
+    "Inovação",
+    "Modelos de negócios"
+  ],
+  "Ciência e indústria": [
+    "Energia",
+    "Óleo e gás",
+    "Engenharia",
+    "Tecnologia industrial"
+  ],
+  "Educação": [
+    "Universidades",
+    "Cursos",
+    "Idiomas",
+    "Aprendizagem"
+  ],
+  "Arte e cultura": [
+    "Cinema",
+    "Literatura",
+    "Fotografia",
+    "Música",
+    "Arquitetura"
+  ],
+  "Gastronomia": [
+    "Chefs",
+    "Receitas",
+    "Técnicas culinárias",
+    "Cozinha internacional"
+  ],
+  "História e sociedade": [
+    "História",
+    "Política",
+    "Geopolítica",
+    "Comportamento"
+  ],
+  "Viagens": [
+    "Países",
+    "Cidades",
+    "Museus",
+    "Experiências culturais"
+  ],
+  "Desenvolvimento pessoal": [
+    "Produtividade",
+    "Organização",
+    "Conhecimento",
+    "Carreira"
+  ],
+  "Design e criatividade": [
+    "Estética",
+    "Identidade visual",
+    "Projetos criativos"
+  ]
+}
